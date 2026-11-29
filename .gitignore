@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.log
+*.tmp
+*.backup-*
+app-backup-*
+.DS_Store
+asdfsdf.yaml
+asdfsdf.yaml.ax15.json
