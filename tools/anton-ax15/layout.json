@@ -1,0 +1,542 @@
+[
+  {
+    "buttons": [
+      {
+        "label": "Firefox",
+        "token": "ctrl-alt-shift-b",
+        "icon": "web",
+        "kde": "Add New → Application → Firefox",
+        "command": ""
+      },
+      {
+        "label": "Dolphin",
+        "token": "win-e",
+        "icon": "folder",
+        "kde": "Dolphin → Launch; verify existing Meta+E",
+        "command": ""
+      },
+      {
+        "label": "Discord",
+        "token": "ctrl-alt-shift-d",
+        "icon": "chat",
+        "kde": "Add New → Application → Discord",
+        "command": ""
+      },
+      {
+        "label": "Steam",
+        "token": "ctrl-alt-shift-g",
+        "icon": "game",
+        "kde": "Add New → Application → Steam",
+        "command": ""
+      },
+      {
+        "label": "Big Picture",
+        "token": "ctrl-alt-shift-p",
+        "icon": "game",
+        "kde": "Add New → Command or Script",
+        "command": "~/.local/bin/ax15-control bigpicture"
+      },
+      {
+        "label": "Move monitor",
+        "token": "ctrl-alt-shift-m",
+        "icon": "screen",
+        "kde": "KWin → Move Window to Next Screen; add or verify shortcut",
+        "command": ""
+      },
+      {
+        "label": "Tile left",
+        "token": "win-left",
+        "icon": "left",
+        "kde": "KWin → Quick Tile Window to the Left; add or verify shortcut",
+        "command": ""
+      },
+      {
+        "label": "Tile right",
+        "token": "win-right",
+        "icon": "right",
+        "kde": "KWin → Quick Tile Window to the Right; add or verify shortcut",
+        "command": ""
+      },
+      {
+        "label": "Maximise",
+        "token": "ctrl-alt-shift-x",
+        "icon": "screen",
+        "kde": "KWin → Maximize Window; add or verify shortcut",
+        "command": ""
+      },
+      {
+        "label": "Overview",
+        "token": "win-w",
+        "icon": "grid",
+        "kde": "KWin → Overview; add or verify shortcut",
+        "command": ""
+      },
+      {
+        "label": "Mute mic",
+        "token": "ctrl-alt-shift-u",
+        "icon": "mic",
+        "kde": "Add New → Command or Script",
+        "command": "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"
+      },
+      {
+        "label": "Region screenshot",
+        "token": "ctrl-alt-shift-s",
+        "icon": "camera",
+        "kde": "Spectacle → Capture Rectangular Region",
+        "command": ""
+      },
+      {
+        "label": "Record region",
+        "token": "ctrl-alt-shift-r",
+        "icon": "camera",
+        "kde": "Spectacle → Record Region; if missing assign to launch Spectacle and use Record tab",
+        "command": ""
+      },
+      {
+        "label": "Audio output",
+        "token": "ctrl-alt-shift-a",
+        "icon": "speaker",
+        "kde": "Add New → Command or Script",
+        "command": "~/.local/bin/ax15-control output"
+      },
+      {
+        "label": "Lock",
+        "token": "win-l",
+        "icon": "lock",
+        "kde": "Session Management → Lock Session; verify existing Meta+L",
+        "command": ""
+      }
+    ],
+    "knobs": [
+      {
+        "ccw": {
+          "label": "Volume down",
+          "token": "volumedown",
+          "icon": "speaker",
+          "kde": "Native media/mouse key; no KDE registration",
+          "command": ""
+        },
+        "press": {
+          "label": "Mute output",
+          "token": "mute",
+          "icon": "speaker",
+          "kde": "Native media/mouse key; no KDE registration",
+          "command": ""
+        },
+        "cw": {
+          "label": "Volume up",
+          "token": "volumeup",
+          "icon": "speaker",
+          "kde": "Native media/mouse key; no KDE registration",
+          "command": ""
+        }
+      },
+      {
+        "ccw": {
+          "label": "Game down",
+          "token": "ctrl-alt-shift-1",
+          "icon": "game",
+          "kde": "Add New → Command or Script",
+          "command": "~/.local/bin/ax15-control game down"
+        },
+        "press": {
+          "label": "Game mute",
+          "token": "ctrl-alt-shift-2",
+          "icon": "game",
+          "kde": "Add New → Command or Script",
+          "command": "~/.local/bin/ax15-control game mute"
+        },
+        "cw": {
+          "label": "Game up",
+          "token": "ctrl-alt-shift-3",
+          "icon": "game",
+          "kde": "Add New → Command or Script",
+          "command": "~/.local/bin/ax15-control game up"
+        }
+      },
+      {
+        "ccw": {
+          "label": "Music down",
+          "token": "ctrl-alt-shift-4",
+          "icon": "music",
+          "kde": "Add New → Command or Script",
+          "command": "~/.local/bin/ax15-control music down"
+        },
+        "press": {
+          "label": "Music mute",
+          "token": "ctrl-alt-shift-5",
+          "icon": "music",
+          "kde": "Add New → Command or Script",
+          "command": "~/.local/bin/ax15-control music mute"
+        },
+        "cw": {
+          "label": "Music up",
+          "token": "ctrl-alt-shift-6",
+          "icon": "music",
+          "kde": "Add New → Command or Script",
+          "command": "~/.local/bin/ax15-control music up"
+        }
+      }
+    ]
+  },
+  {
+    "buttons": [
+      {
+        "label": "Steam overlay",
+        "token": "shift-tab",
+        "icon": "game",
+        "kde": "Steam → Settings → In Game → Overlay shortcut; no KDE binding",
+        "command": ""
+      },
+      {
+        "label": "MangoHud",
+        "token": "rshift-f12",
+        "icon": "activity",
+        "kde": "MangoHud default Right Shift+F12; must be enabled in game; no KDE binding",
+        "command": ""
+      },
+      {
+        "label": "Steam screenshot",
+        "token": "f12",
+        "icon": "camera",
+        "kde": "Steam → Settings → In Game → Screenshot shortcut F12; no KDE binding",
+        "command": ""
+      },
+      {
+        "label": "Recording marker",
+        "token": "ctrl-f12",
+        "icon": "camera",
+        "kde": "Steam → Settings → Game Recording → Timeline marker Ctrl+F12; no KDE binding",
+        "command": ""
+      },
+      {
+        "label": "Do Not Disturb",
+        "token": "ctrl-alt-shift-h",
+        "icon": "bell",
+        "kde": "Notifications → Toggle Do Not Disturb; if not listed use notification tray manually",
+        "command": ""
+      },
+      {
+        "label": "Previous track",
+        "token": "prev",
+        "icon": "left",
+        "kde": "Native media/mouse key; no KDE registration",
+        "command": ""
+      },
+      {
+        "label": "Play / pause",
+        "token": "play",
+        "icon": "play",
+        "kde": "Native media/mouse key; no KDE registration",
+        "command": ""
+      },
+      {
+        "label": "Next track",
+        "token": "next",
+        "icon": "right",
+        "kde": "Native media/mouse key; no KDE registration",
+        "command": ""
+      },
+      {
+        "label": "Pick game",
+        "token": "ctrl-alt-shift-j",
+        "icon": "game",
+        "kde": "Add New → Command or Script",
+        "command": "~/.local/bin/ax15-control pick game"
+      },
+      {
+        "label": "Pick music",
+        "token": "ctrl-alt-shift-k",
+        "icon": "music",
+        "kde": "Add New → Command or Script",
+        "command": "~/.local/bin/ax15-control pick music"
+      },
+      {
+        "label": "Pick voice",
+        "token": "ctrl-alt-shift-l",
+        "icon": "chat",
+        "kde": "Add New → Command or Script",
+        "command": "~/.local/bin/ax15-control pick voice"
+      },
+      {
+        "label": "Audio output",
+        "token": "ctrl-alt-shift-a",
+        "icon": "speaker",
+        "kde": "Add New → Command or Script",
+        "command": "~/.local/bin/ax15-control output"
+      },
+      {
+        "label": "Mute mic",
+        "token": "ctrl-alt-shift-u",
+        "icon": "mic",
+        "kde": "Add New → Command or Script",
+        "command": "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"
+      },
+      {
+        "label": "Fullscreen",
+        "token": "ctrl-alt-shift-f",
+        "icon": "screen",
+        "kde": "KWin → Make Window Fullscreen; add or verify shortcut",
+        "command": ""
+      },
+      {
+        "label": "Discord",
+        "token": "ctrl-alt-shift-d",
+        "icon": "chat",
+        "kde": "Add New → Application → Discord",
+        "command": ""
+      }
+    ],
+    "knobs": [
+      {
+        "ccw": {
+          "label": "Volume down",
+          "token": "volumedown",
+          "icon": "speaker",
+          "kde": "Native media/mouse key; no KDE registration",
+          "command": ""
+        },
+        "press": {
+          "label": "Mute output",
+          "token": "mute",
+          "icon": "speaker",
+          "kde": "Native media/mouse key; no KDE registration",
+          "command": ""
+        },
+        "cw": {
+          "label": "Volume up",
+          "token": "volumeup",
+          "icon": "speaker",
+          "kde": "Native media/mouse key; no KDE registration",
+          "command": ""
+        }
+      },
+      {
+        "ccw": {
+          "label": "Game down",
+          "token": "ctrl-alt-shift-1",
+          "icon": "game",
+          "kde": "Add New → Command or Script",
+          "command": "~/.local/bin/ax15-control game down"
+        },
+        "press": {
+          "label": "Game mute",
+          "token": "ctrl-alt-shift-2",
+          "icon": "game",
+          "kde": "Add New → Command or Script",
+          "command": "~/.local/bin/ax15-control game mute"
+        },
+        "cw": {
+          "label": "Game up",
+          "token": "ctrl-alt-shift-3",
+          "icon": "game",
+          "kde": "Add New → Command or Script",
+          "command": "~/.local/bin/ax15-control game up"
+        }
+      },
+      {
+        "ccw": {
+          "label": "Voice down",
+          "token": "ctrl-alt-shift-7",
+          "icon": "chat",
+          "kde": "Add New → Command or Script",
+          "command": "~/.local/bin/ax15-control voice down"
+        },
+        "press": {
+          "label": "Voice mute",
+          "token": "ctrl-alt-shift-8",
+          "icon": "chat",
+          "kde": "Add New → Command or Script",
+          "command": "~/.local/bin/ax15-control voice mute"
+        },
+        "cw": {
+          "label": "Voice up",
+          "token": "ctrl-alt-shift-9",
+          "icon": "chat",
+          "kde": "Add New → Command or Script",
+          "command": "~/.local/bin/ax15-control voice up"
+        }
+      }
+    ]
+  },
+  {
+    "buttons": [
+      {
+        "label": "System Monitor",
+        "token": "win-ctrl-shift-s",
+        "icon": "activity",
+        "kde": "Add New → Application → System Monitor",
+        "command": ""
+      },
+      {
+        "label": "OpenRGB",
+        "token": "win-ctrl-shift-r",
+        "icon": "light",
+        "kde": "Add New → Application → OpenRGB",
+        "command": ""
+      },
+      {
+        "label": "GPU monitor",
+        "token": "win-ctrl-shift-g",
+        "icon": "activity",
+        "kde": "Add New → Command or Script",
+        "command": "~/.local/bin/ax15-control gpu"
+      },
+      {
+        "label": "System Settings",
+        "token": "win-ctrl-shift-c",
+        "icon": "settings",
+        "kde": "Add New → Application → System Settings",
+        "command": ""
+      },
+      {
+        "label": "Discover",
+        "token": "win-ctrl-shift-d",
+        "icon": "settings",
+        "kde": "Add New → Application → Discover",
+        "command": ""
+      },
+      {
+        "label": "Network settings",
+        "token": "win-ctrl-shift-n",
+        "icon": "settings",
+        "kde": "Add New → Command or Script",
+        "command": "kcmshell6 kcm_networkmanagement"
+      },
+      {
+        "label": "Display settings",
+        "token": "win-ctrl-shift-v",
+        "icon": "screen",
+        "kde": "Add New → Command or Script",
+        "command": "kcmshell6 kcm_kscreen"
+      },
+      {
+        "label": "Bluetooth settings",
+        "token": "win-ctrl-shift-b",
+        "icon": "settings",
+        "kde": "Add New → Command or Script",
+        "command": "kcmshell6 kcm_bluetooth"
+      },
+      {
+        "label": "Konsole",
+        "token": "ctrl-alt-t",
+        "icon": "terminal",
+        "kde": "Add New → Application → Konsole",
+        "command": ""
+      },
+      {
+        "label": "System logs",
+        "token": "win-ctrl-shift-j",
+        "icon": "terminal",
+        "kde": "Add New → Command or Script",
+        "command": "~/.local/bin/ax15-control logs"
+      },
+      {
+        "label": "Storage browser",
+        "token": "win-ctrl-shift-f",
+        "icon": "folder",
+        "kde": "Add New → Command or Script",
+        "command": "~/.local/bin/ax15-control storage"
+      },
+      {
+        "label": "Displays off",
+        "token": "win-ctrl-shift-o",
+        "icon": "screen",
+        "kde": "Add New → Command or Script",
+        "command": "~/.local/bin/ax15-control display-off"
+      },
+      {
+        "label": "Clipboard",
+        "token": "win-v",
+        "icon": "clipboard",
+        "kde": "Klipper → Show Clipboard History; verify existing Meta+V",
+        "command": ""
+      },
+      {
+        "label": "Lock",
+        "token": "win-l",
+        "icon": "lock",
+        "kde": "Session Management → Lock Session; verify existing Meta+L",
+        "command": ""
+      },
+      {
+        "label": "Suspend",
+        "token": "win-ctrl-shift-h",
+        "icon": "lock",
+        "kde": "Add New → Command or Script",
+        "command": "~/.local/bin/ax15-control suspend"
+      }
+    ],
+    "knobs": [
+      {
+        "ccw": {
+          "label": "Volume down",
+          "token": "volumedown",
+          "icon": "speaker",
+          "kde": "Native media/mouse key; no KDE registration",
+          "command": ""
+        },
+        "press": {
+          "label": "Mute output",
+          "token": "mute",
+          "icon": "speaker",
+          "kde": "Native media/mouse key; no KDE registration",
+          "command": ""
+        },
+        "cw": {
+          "label": "Volume up",
+          "token": "volumeup",
+          "icon": "speaker",
+          "kde": "Native media/mouse key; no KDE registration",
+          "command": ""
+        }
+      },
+      {
+        "ccw": {
+          "label": "Previous desktop",
+          "token": "win-ctrl-shift-left",
+          "icon": "left",
+          "kde": "KWin → Switch to Previous Desktop; add or verify shortcut",
+          "command": ""
+        },
+        "press": {
+          "label": "Overview",
+          "token": "win-w",
+          "icon": "grid",
+          "kde": "KWin → Overview; add or verify shortcut",
+          "command": ""
+        },
+        "cw": {
+          "label": "Next desktop",
+          "token": "win-ctrl-shift-right",
+          "icon": "right",
+          "kde": "KWin → Switch to Next Desktop; add or verify shortcut",
+          "command": ""
+        }
+      },
+      {
+        "ccw": {
+          "label": "Scroll down",
+          "token": "wheeldown",
+          "icon": "grid",
+          "kde": "Native media/mouse key; no KDE registration",
+          "command": ""
+        },
+        "press": {
+          "label": "Middle click",
+          "token": "click(middle)",
+          "icon": "grid",
+          "kde": "Native media/mouse key; no KDE registration",
+          "command": ""
+        },
+        "cw": {
+          "label": "Scroll up",
+          "token": "wheelup",
+          "icon": "grid",
+          "kde": "Native media/mouse key; no KDE registration",
+          "command": ""
+        }
+      }
+    ]
+  }
+]
