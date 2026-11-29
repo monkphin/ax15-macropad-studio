@@ -1,6 +1,6 @@
 # Bazzite installation
 
-The full application import is required before these steps can be used for a fresh installation. The tested configuration uses x86_64 Bazzite, KDE Plasma 6, Python 3, Tkinter, CustomTkinter, PyYAML, Pillow and ch57x-keyboard-tool 1.8.0.
+The tested configuration uses x86_64 Bazzite, KDE Plasma 6, Python 3, Tkinter, CustomTkinter, PyYAML, Pillow and ch57x-keyboard-tool 1.8.0.
 
 If Tkinter is missing:
 
@@ -38,9 +38,11 @@ lsusb -d 1189:8840
 
 ## Profile and shortcuts
 
-Once the application and preset tools are imported, from the repository root:
+Clone the repository and run the installer from its root:
 
 ```bash
+git clone https://github.com/monkphin/ax15-macropad-studio.git
+cd ax15-macropad-studio
 python3 tools/anton-ax15/install.py --app "$PWD" --orientation normal
 python3 app/macropad_studio.py
 ```
@@ -65,3 +67,24 @@ Review any skipped conflicts. The registrar is specific to the supplied profile.
 ```
 
 Layer numbering is zero-based; mode and colour are one argument. Confirm physical layer switching and Bluetooth persistence on your particular unit.
+
+## KDE application launcher
+
+From the cloned repository root, after confirming the GUI starts:
+
+```bash
+mkdir -p "$HOME/.local/share/applications"
+cat > "$HOME/.local/share/applications/macropad-studio.desktop" <<EOF
+[Desktop Entry]
+Type=Application
+Name=MacroPad Studio
+Exec=/usr/bin/python3 "$PWD/app/macropad_studio.py"
+Path=$PWD
+Icon=input-keyboard
+Terminal=false
+Categories=Settings;Utility;
+EOF
+kbuildsycoca6 --noincremental
+```
+
+The launcher uses the clone's absolute path; regenerate it if you move the clone. The optional original preset library and decorative asset are not mirrored; see [patch provenance](PATCHES.md) for overlay instructions.
